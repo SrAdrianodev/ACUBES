@@ -1,7 +1,5 @@
-
 import flet as ft
 from datetime import datetime
-
 
 COR_FUNDO_JANELA = "#FFFFFF"
 COR_SUPERFICIE = "#FFFFFF"
